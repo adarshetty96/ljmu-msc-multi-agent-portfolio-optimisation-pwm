@@ -22,7 +22,5 @@ MSc Data Science dissertation implementation and backtesting artefacts for **Liv
    ```bash
    pip install -r requirements.txt
    ```
-
-2. Copy .env.example to .env and add your GEMINI_API_KEY if you intend to generate uncached LLM calls (cached responses in logs/llm_cache_corrected.json are already included).
-
-3. Open Multi_Agent_Portfolio_Management_Framework_Implementation_and_Backtesting_3.ipynb in Jupyter and run cells sequentially, or view the pre-executed .html file directly.
+2. Copy `.env.example` to `.env` and add your `GEMINI_API_KEY` if you intend to generate uncached LLM calls (cached responses in `logs/llm_cache_corrected.json` are already included).
+3. Open `Multi_Agent_Portfolio_Management_Framework_Implementation_and_Backtesting_3.ipynb` in Jupyter and run cells sequentially, or view the pre-executed `.html` file directly.
