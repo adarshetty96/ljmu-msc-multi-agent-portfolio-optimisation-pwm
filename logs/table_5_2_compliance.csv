@@ -1,0 +1,10 @@
+Strategy / Tier,2022 Calendar Period,2023 Calendar Period,2024 Calendar Period,Overall SCR,Pre-Trade Breaches Avoided
+Multi-Agent: Conservative,100.0%,100.0%,100.0%,100.0%,11
+Multi-Agent: Moderate,100.0%,100.0%,100.0%,100.0%,3
+Multi-Agent: Aggressive,100.0%,100.0%,100.0%,100.0%,4
+Markowitz (vs Conservative rules),0.0%,0.0%,0.0%,0.0%,N/A
+Markowitz (vs Moderate rules),0.0%,0.0%,0.0%,0.0%,N/A
+Markowitz (vs Aggressive rules),50.0%,0.0%,0.0%,16.7%,N/A
+Equal-Weight (vs Conservative rules),0.0%,0.0%,0.0%,0.0%,N/A
+Equal-Weight (vs Moderate rules),100.0%,100.0%,100.0%,100.0%,N/A
+Equal-Weight (vs Aggressive rules),100.0%,100.0%,100.0%,100.0%,N/A

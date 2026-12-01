@@ -1,0 +1,6 @@
+Metric,Multi-Agent: Conservative,Multi-Agent: Moderate,Multi-Agent: Aggressive,Markowitz MVO (no tier-specific constraints),Equal-Weight (1/N)
+Annualised Return (net),7.58%,11.14%,14.68%,15.10%,11.09%
+Annualised Volatility,11.57%,13.76%,18.10%,20.20%,12.56%
+Sharpe Ratio,0.37,0.57,0.65,0.62,0.61
+Max Drawdown,-15.34%,-14.21%,-16.48%,-16.29%,-17.12%
+Final Portfolio Value ($1M),"$1,244,133","$1,371,239","$1,505,854","$1,522,292","$1,369,359"

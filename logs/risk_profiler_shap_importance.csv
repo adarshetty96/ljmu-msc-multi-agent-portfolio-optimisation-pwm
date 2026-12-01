@@ -1,0 +1,8 @@
+Feature,Mean_Abs_SHAP
+q2_growth_priority,0.9194
+q6_volatility_tolerance,0.739
+q1_loss_reaction,0.7195
+horizon_years,0.5524
+q3_experience_years,0.4179
+q5_income_stability,0.3574
+q4_liquidity_need,0.2679

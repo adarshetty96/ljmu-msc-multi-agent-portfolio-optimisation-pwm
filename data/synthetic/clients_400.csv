@@ -1,0 +1,401 @@
+client_id,age,annual_income,investable_assets,employment_status,horizon_years,q1_loss_reaction,q2_growth_priority,q3_experience_years,q4_liquidity_need,q5_income_stability,q6_volatility_tolerance,composite_score,risk_tier
+CLT_001,32,515983,3427080,Business Owner,7,5,4,5,5,4,4,62.26,Aggressive
+CLT_002,62,291550,3454334,Retired,7,3,1,3,5,4,8,37.68,Conservative
+CLT_003,57,361198,2305245,Self-Employed,5,5,3,1,2,4,6,66.8,Aggressive
+CLT_004,47,331077,3896156,Self-Employed,5,3,1,15,2,1,5,40.2,Conservative
+CLT_005,47,436117,2538876,Salaried,5,4,3,3,3,5,2,47.35,Moderate
+CLT_006,66,785530,7724636,Retired,2,4,2,10,5,5,6,41.62,Moderate
+CLT_007,31,380720,910150,Salaried,2,5,2,0,5,5,2,38.59,Conservative
+CLT_008,59,516157,3784642,Business Owner,10,4,3,0,3,5,4,52.33,Moderate
+CLT_009,37,117290,1163707,Salaried,5,1,2,10,1,5,5,37.13,Conservative
+CLT_010,32,352640,3952871,Self-Employed,20,1,2,3,3,4,2,29.87,Conservative
+CLT_011,51,227800,2309236,Business Owner,7,3,4,10,4,1,4,61.53,Aggressive
+CLT_012,71,185285,349853,Self-Employed,1,3,5,0,3,3,3,43.18,Moderate
+CLT_013,61,223466,1209705,Retired,3,4,1,20,2,2,9,44.47,Moderate
+CLT_014,62,301411,606238,Salaried,3,3,2,10,2,2,9,45.43,Moderate
+CLT_015,60,599437,1586987,Self-Employed,20,3,5,15,1,5,1,71.74,Aggressive
+CLT_016,63,174640,1500281,Salaried,3,5,3,1,2,5,7,62.4,Aggressive
+CLT_017,51,368371,3311364,Salaried,7,2,2,3,4,3,7,39.77,Conservative
+CLT_018,33,277536,2671025,Salaried,20,3,3,3,2,4,4,58.63,Aggressive
+CLT_019,65,302482,3202465,Salaried,20,3,1,5,5,1,5,33.11,Conservative
+CLT_020,48,628767,5824916,Salaried,3,3,1,3,1,2,8,40.45,Moderate
+CLT_021,50,486972,4825479,Self-Employed,1,5,4,0,3,5,4,50.12,Moderate
+CLT_022,44,755827,1522325,Self-Employed,3,5,3,3,3,3,1,40.4,Conservative
+CLT_023,36,332708,1318395,Self-Employed,2,3,4,3,5,3,4,35.41,Conservative
+CLT_024,69,247021,1983560,Salaried,3,3,2,3,5,3,3,22.06,Conservative
+CLT_025,63,320256,3365991,Salaried,7,3,5,1,3,2,4,56.74,Aggressive
+CLT_026,56,413897,640402,Salaried,15,1,3,3,4,5,3,44.44,Moderate
+CLT_027,46,399159,2755637,Business Owner,7,3,4,5,4,4,2,50.97,Moderate
+CLT_028,65,199503,1718023,Business Owner,7,2,1,3,3,4,10,41.45,Moderate
+CLT_029,52,380700,689400,Salaried,3,1,1,3,1,2,2,20.63,Conservative
+CLT_030,47,410661,2346612,Self-Employed,15,1,4,5,3,4,8,49.28,Moderate
+CLT_031,48,1446432,15772135,Salaried,7,3,5,10,2,5,8,76.98,Aggressive
+CLT_032,38,1016895,8696419,Salaried,15,1,5,3,3,4,7,61.14,Aggressive
+CLT_033,32,226548,905152,Salaried,20,4,2,5,4,3,10,65.47,Aggressive
+CLT_034,52,309260,3233066,Salaried,5,3,1,20,2,2,1,34.65,Conservative
+CLT_035,67,161960,834795,Self-Employed,2,2,5,5,2,3,4,42.9,Moderate
+CLT_036,30,261741,2737842,Retired,3,4,4,15,5,2,2,40.76,Moderate
+CLT_037,66,430879,1998808,Salaried,5,3,2,10,2,4,6,44.86,Moderate
+CLT_038,65,703075,5412526,Self-Employed,20,4,4,0,1,1,7,69.32,Aggressive
+CLT_039,40,242559,1374793,Business Owner,5,4,5,3,4,1,9,65.45,Aggressive
+CLT_040,56,252766,1108546,Retired,10,1,2,10,4,4,4,28.58,Conservative
+CLT_041,35,111189,1201825,Self-Employed,7,2,4,20,5,2,3,39.34,Conservative
+CLT_042,62,331218,1149238,Salaried,3,3,4,5,4,3,10,52.72,Moderate
+CLT_043,59,201929,482715,Self-Employed,5,5,3,0,5,3,7,49.71,Moderate
+CLT_044,43,270711,1377982,Salaried,10,1,4,5,3,3,8,44.52,Moderate
+CLT_045,31,223625,2020499,Retired,10,1,2,1,2,4,5,28.31,Conservative
+CLT_046,71,343916,3431604,Salaried,5,5,5,10,5,2,5,59.31,Aggressive
+CLT_047,48,137757,1651266,Self-Employed,3,5,5,5,2,4,4,66.01,Aggressive
+CLT_048,68,161639,745446,Salaried,10,1,5,10,2,2,8,54.51,Moderate
+CLT_049,58,1168329,6756902,Salaried,3,3,4,15,5,2,3,44.67,Moderate
+CLT_050,63,178423,523961,Business Owner,20,4,1,5,5,3,10,60.13,Aggressive
+CLT_051,62,198147,1493266,Self-Employed,3,1,2,5,2,5,2,20.32,Conservative
+CLT_052,36,994805,11912382,Salaried,2,2,3,10,4,2,5,35.38,Conservative
+CLT_053,44,1790108,15859015,Retired,7,2,5,15,5,3,4,58.62,Aggressive
+CLT_054,49,190163,1473712,Business Owner,7,4,3,15,4,1,7,54.91,Aggressive
+CLT_055,50,295807,1662398,Salaried,7,2,3,0,1,1,7,40.13,Conservative
+CLT_056,29,437073,4856159,Self-Employed,5,3,1,5,4,4,10,49.4,Moderate
+CLT_057,52,937323,6296583,Self-Employed,20,2,4,1,1,4,8,62.89,Aggressive
+CLT_058,34,210497,612725,Self-Employed,7,4,2,15,5,2,3,48.77,Moderate
+CLT_059,61,316505,1689020,Salaried,7,1,1,5,1,4,3,29.73,Conservative
+CLT_060,58,555450,1224906,Salaried,5,2,5,3,5,2,9,50.04,Moderate
+CLT_061,69,460064,1665790,Retired,2,2,1,1,1,2,5,27.82,Conservative
+CLT_062,61,294523,496425,Retired,7,5,1,3,3,3,1,38.1,Conservative
+CLT_063,44,336514,2106388,Business Owner,3,5,1,10,2,2,9,58.52,Aggressive
+CLT_064,71,170043,1388005,Retired,7,3,3,1,5,5,7,44.92,Moderate
+CLT_065,46,317744,1621946,Business Owner,2,1,1,0,2,3,1,11.71,Conservative
+CLT_066,42,312852,1850209,Business Owner,20,4,5,15,4,2,8,79.44,Aggressive
+CLT_067,68,411553,4762366,Business Owner,7,3,3,10,1,3,7,61.69,Aggressive
+CLT_068,44,266884,2507538,Self-Employed,15,5,2,1,3,4,7,57.29,Aggressive
+CLT_069,31,469463,3370272,Self-Employed,7,2,1,3,5,2,9,36.83,Conservative
+CLT_070,49,632220,2837200,Salaried,2,5,3,20,5,5,5,60.33,Aggressive
+CLT_071,63,394544,4307815,Self-Employed,15,5,1,10,2,3,5,52.58,Moderate
+CLT_072,36,439532,1744291,Salaried,7,2,5,5,2,4,7,66.62,Aggressive
+CLT_073,48,372963,1833522,Salaried,10,4,2,3,3,5,2,56.67,Aggressive
+CLT_074,33,362234,4000939,Self-Employed,5,2,3,3,3,3,2,37.51,Conservative
+CLT_075,58,243565,1719615,Salaried,7,2,1,0,3,1,9,39.13,Conservative
+CLT_076,49,431089,4006687,Salaried,15,2,1,10,1,4,3,44.34,Moderate
+CLT_077,42,343345,2644724,Business Owner,7,4,2,0,4,1,6,31.19,Conservative
+CLT_078,38,1145374,9576599,Business Owner,5,2,1,0,2,3,3,14.28,Conservative
+CLT_079,53,860565,3996054,Salaried,10,4,4,10,2,5,3,66.44,Aggressive
+CLT_080,58,447850,1806809,Salaried,10,3,5,20,5,3,6,62.54,Aggressive
+CLT_081,70,238069,1163245,Salaried,20,4,5,10,4,4,9,77.34,Aggressive
+CLT_082,47,196452,615314,Business Owner,5,5,2,5,2,3,5,51.02,Moderate
+CLT_083,35,697409,7448537,Business Owner,5,1,4,5,5,2,2,31.66,Conservative
+CLT_084,65,418533,1872555,Salaried,15,5,3,3,2,2,3,52.49,Moderate
+CLT_085,56,471690,3488448,Business Owner,7,1,1,3,3,3,2,16.26,Conservative
+CLT_086,59,138756,1361991,Salaried,10,3,1,5,2,1,9,52.88,Moderate
+CLT_087,32,603252,5869734,Salaried,7,2,3,3,1,3,4,37.12,Conservative
+CLT_088,42,465064,2838311,Retired,3,4,3,5,3,3,4,50.18,Moderate
+CLT_089,62,196666,1278467,Salaried,10,4,1,15,3,5,1,43.58,Moderate
+CLT_090,65,279473,3338128,Salaried,3,5,5,20,5,1,5,65.73,Aggressive
+CLT_091,47,418756,3594297,Salaried,3,3,4,0,2,5,10,65.99,Aggressive
+CLT_092,64,372822,3748241,Self-Employed,7,5,3,3,5,3,5,55.21,Aggressive
+CLT_093,65,308447,3385766,Retired,10,2,5,1,4,4,7,61.46,Aggressive
+CLT_094,45,342176,3342954,Retired,15,2,5,3,1,3,2,51.74,Moderate
+CLT_095,68,315341,1086155,Salaried,5,2,5,3,4,2,2,45.32,Moderate
+CLT_096,40,393922,2916122,Salaried,2,3,2,1,3,5,8,38.9,Conservative
+CLT_097,38,813678,2091061,Business Owner,20,4,5,10,2,2,1,67.71,Aggressive
+CLT_098,58,88286,737689,Salaried,3,5,3,5,3,1,5,50.62,Moderate
+CLT_099,56,317976,3666634,Business Owner,3,2,4,15,2,4,4,54.18,Moderate
+CLT_100,34,399145,2747589,Self-Employed,5,2,5,0,4,4,1,40.93,Moderate
+CLT_101,65,426256,2577233,Salaried,7,5,1,0,3,5,6,43.78,Moderate
+CLT_102,36,295211,553918,Business Owner,15,3,3,3,3,3,10,56.75,Aggressive
+CLT_103,64,137833,1595779,Salaried,10,2,1,0,2,1,1,25.36,Conservative
+CLT_104,28,433825,1119931,Salaried,10,5,2,3,2,1,9,60.43,Aggressive
+CLT_105,63,936629,1808940,Self-Employed,3,3,3,20,3,3,6,57.25,Aggressive
+CLT_106,63,155807,636268,Self-Employed,5,5,5,1,3,2,8,67.19,Aggressive
+CLT_107,63,582512,1274576,Self-Employed,7,5,5,1,2,5,1,55.64,Aggressive
+CLT_108,57,302341,1898319,Self-Employed,3,5,2,5,3,1,9,56.66,Aggressive
+CLT_109,49,350204,2423034,Retired,5,3,2,5,2,5,1,34.98,Conservative
+CLT_110,59,202988,970685,Retired,5,4,3,5,3,2,10,59.79,Aggressive
+CLT_111,40,301356,613285,Self-Employed,2,5,5,3,1,1,7,62.76,Aggressive
+CLT_112,63,740458,1978358,Salaried,7,2,5,15,3,2,4,63.97,Aggressive
+CLT_113,53,499049,2763382,Business Owner,10,1,2,1,4,1,1,13.78,Conservative
+CLT_114,48,939188,2005681,Retired,2,2,1,3,5,3,7,22.81,Conservative
+CLT_115,50,692162,6112477,Salaried,7,4,4,10,4,2,1,49.45,Moderate
+CLT_116,53,461158,1694163,Self-Employed,10,3,2,15,4,3,7,47.54,Moderate
+CLT_117,29,945211,4415790,Salaried,10,1,1,3,1,3,8,39.15,Conservative
+CLT_118,34,461135,2600026,Salaried,15,3,1,5,2,1,3,46.39,Moderate
+CLT_119,39,571142,3355117,Self-Employed,5,1,3,0,4,1,3,19.55,Conservative
+CLT_120,33,307701,466917,Salaried,15,3,2,1,5,1,3,37.14,Conservative
+CLT_121,47,375720,1005704,Business Owner,3,3,3,0,3,1,3,18.25,Conservative
+CLT_122,58,246820,2606179,Business Owner,5,4,2,10,5,1,2,33.97,Conservative
+CLT_123,57,624228,944423,Business Owner,3,3,4,3,2,2,3,41.68,Moderate
+CLT_124,49,189459,1295095,Salaried,7,3,4,10,1,3,7,59.57,Aggressive
+CLT_125,66,556984,3698246,Salaried,5,4,3,0,1,2,4,52.16,Moderate
+CLT_126,53,326159,1629975,Business Owner,3,4,1,15,3,2,8,46.12,Moderate
+CLT_127,31,689819,4158873,Business Owner,10,5,3,15,4,3,9,71.61,Aggressive
+CLT_128,62,547423,5307869,Self-Employed,5,2,4,0,2,3,8,48.11,Moderate
+CLT_129,53,985944,10187403,Business Owner,5,3,2,0,4,2,6,24.67,Conservative
+CLT_130,56,541406,2292128,Salaried,3,2,2,0,4,2,4,17.59,Conservative
+CLT_131,53,152569,745474,Business Owner,5,3,3,15,2,3,10,68.31,Aggressive
+CLT_132,52,349121,1412567,Salaried,5,1,2,1,2,1,3,10.62,Conservative
+CLT_133,32,190117,1243092,Salaried,5,3,3,5,4,3,5,39.0,Conservative
+CLT_134,53,272378,2362664,Self-Employed,3,1,2,3,4,5,5,25.5,Conservative
+CLT_135,63,831657,3240680,Salaried,10,3,2,10,1,2,8,64.63,Aggressive
+CLT_136,41,514341,2557676,Salaried,20,5,4,5,2,1,6,74.68,Aggressive
+CLT_137,55,246616,2779125,Salaried,7,5,3,5,3,4,8,61.8,Aggressive
+CLT_138,29,207410,416889,Salaried,7,3,3,20,3,1,10,66.52,Aggressive
+CLT_139,43,368807,2337528,Business Owner,15,1,4,1,1,1,4,42.46,Moderate
+CLT_140,47,185515,1664321,Salaried,20,2,2,15,5,1,9,56.55,Aggressive
+CLT_141,72,250414,771216,Self-Employed,7,1,1,0,2,5,2,15.21,Conservative
+CLT_142,37,430027,858947,Business Owner,15,4,5,5,2,5,10,91.7,Aggressive
+CLT_143,40,683800,2018000,Salaried,15,5,1,15,1,3,2,56.47,Aggressive
+CLT_144,46,506266,5643672,Salaried,10,3,3,10,5,4,9,53.77,Moderate
+CLT_145,72,102722,164070,Business Owner,7,1,2,10,2,4,4,35.33,Conservative
+CLT_146,66,428223,1489094,Business Owner,2,1,2,3,5,4,10,34.14,Conservative
+CLT_147,29,376856,689072,Self-Employed,1,5,1,3,3,3,2,30.03,Conservative
+CLT_148,38,454812,1210531,Business Owner,7,2,5,3,5,5,5,53.77,Moderate
+CLT_149,64,881090,7058912,Salaried,7,1,3,5,1,4,10,49.67,Moderate
+CLT_150,30,116450,470132,Salaried,5,1,2,5,1,1,1,24.94,Conservative
+CLT_151,66,261684,1956539,Business Owner,7,2,4,3,5,2,3,38.46,Conservative
+CLT_152,40,501319,3858678,Salaried,7,4,1,3,5,5,1,30.7,Conservative
+CLT_153,69,151770,1581302,Business Owner,15,5,3,3,3,3,4,59.29,Aggressive
+CLT_154,41,815675,1264120,Self-Employed,2,2,3,3,1,2,4,36.51,Conservative
+CLT_155,47,443563,4639837,Business Owner,3,4,3,1,5,5,7,51.42,Moderate
+CLT_156,57,577013,4616536,Self-Employed,10,1,1,15,2,4,3,45.56,Moderate
+CLT_157,33,264601,849053,Salaried,15,1,5,5,5,3,2,50.53,Moderate
+CLT_158,53,566691,5449211,Salaried,20,1,2,1,5,3,2,31.55,Conservative
+CLT_159,50,651908,6833730,Salaried,15,5,4,10,5,1,10,91.61,Aggressive
+CLT_160,63,411713,1716747,Business Owner,15,3,4,15,4,2,10,75.83,Aggressive
+CLT_161,72,412058,4593348,Salaried,5,5,2,1,4,3,3,43.09,Moderate
+CLT_162,57,420285,2635944,Salaried,5,1,1,1,3,5,2,22.19,Conservative
+CLT_163,46,225293,1765386,Salaried,5,1,2,0,1,2,1,15.21,Conservative
+CLT_164,46,333987,3954012,Salaried,7,5,5,0,2,1,10,70.78,Aggressive
+CLT_165,46,333071,1763986,Business Owner,20,1,5,10,4,3,8,60.64,Aggressive
+CLT_166,64,447247,4489542,Salaried,5,1,5,20,5,5,8,61.24,Aggressive
+CLT_167,42,627753,3040327,Retired,7,3,2,0,3,3,3,33.13,Conservative
+CLT_168,35,202360,2001692,Salaried,5,4,4,10,4,2,7,59.61,Aggressive
+CLT_169,43,338150,2640175,Self-Employed,3,2,1,0,1,4,1,26.69,Conservative
+CLT_170,29,818149,3085841,Salaried,3,3,4,5,3,4,7,58.4,Aggressive
+CLT_171,32,240632,1407041,Salaried,2,4,3,10,3,2,6,49.61,Moderate
+CLT_172,32,230443,1114232,Business Owner,20,3,4,3,5,5,4,53.15,Moderate
+CLT_173,62,404848,939303,Retired,5,2,4,0,2,3,8,55.68,Aggressive
+CLT_174,60,576316,1045013,Business Owner,15,1,5,5,2,1,7,62.2,Aggressive
+CLT_175,59,364500,1872810,Salaried,10,3,3,20,2,3,5,50.47,Moderate
+CLT_176,48,752328,1278851,Salaried,3,5,2,3,1,5,2,45.93,Moderate
+CLT_177,60,580262,1878668,Self-Employed,3,4,3,1,3,2,1,36.24,Conservative
+CLT_178,35,575503,5245378,Salaried,15,5,1,1,4,3,10,63.06,Aggressive
+CLT_179,68,491277,4389539,Business Owner,5,1,1,5,5,4,3,22.13,Conservative
+CLT_180,50,1303038,12059739,Self-Employed,15,1,3,5,5,4,4,42.0,Moderate
+CLT_181,70,323566,1562858,Self-Employed,3,3,5,10,1,5,7,71.59,Aggressive
+CLT_182,34,120338,1305090,Business Owner,10,1,3,10,2,1,3,37.99,Conservative
+CLT_183,50,875315,6770754,Business Owner,15,3,4,15,2,3,4,63.63,Aggressive
+CLT_184,59,281606,795051,Salaried,3,5,1,15,2,3,8,55.19,Aggressive
+CLT_185,50,384359,1156553,Salaried,5,2,3,1,5,1,6,31.76,Conservative
+CLT_186,48,744339,6533437,Self-Employed,20,3,4,5,1,4,7,69.91,Aggressive
+CLT_187,35,150055,497569,Self-Employed,5,4,2,3,1,1,1,26.07,Conservative
+CLT_188,45,181969,1242224,Salaried,5,1,1,3,5,3,5,16.51,Conservative
+CLT_189,38,150136,1788665,Salaried,5,5,1,20,5,2,5,45.03,Moderate
+CLT_190,41,234034,360899,Business Owner,5,2,5,10,2,1,7,55.26,Aggressive
+CLT_191,58,461298,772253,Business Owner,10,5,4,20,2,5,2,70.27,Aggressive
+CLT_192,56,483256,5763981,Self-Employed,10,4,2,3,3,2,2,42.69,Moderate
+CLT_193,55,421658,3220922,Salaried,5,1,2,5,3,2,8,28.19,Conservative
+CLT_194,44,166537,471725,Salaried,15,4,1,5,5,5,7,44.19,Moderate
+CLT_195,71,101665,1110351,Self-Employed,3,1,5,1,3,5,9,50.93,Moderate
+CLT_196,31,373209,4009754,Salaried,1,3,1,1,1,1,3,27.49,Conservative
+CLT_197,43,279434,1992393,Self-Employed,7,5,4,5,3,2,10,79.02,Aggressive
+CLT_198,33,466336,3744126,Self-Employed,20,5,2,0,3,4,3,57.66,Aggressive
+CLT_199,43,532892,2327920,Salaried,1,5,2,20,3,4,7,50.41,Moderate
+CLT_200,71,390831,793565,Salaried,3,3,2,1,3,5,2,31.0,Conservative
+CLT_201,44,550219,4260323,Salaried,7,3,5,1,5,3,10,62.45,Aggressive
+CLT_202,68,410884,1887983,Business Owner,15,2,1,10,5,1,4,33.55,Conservative
+CLT_203,50,484821,4105474,Self-Employed,2,5,2,0,2,5,9,59.2,Aggressive
+CLT_204,59,245838,2527355,Salaried,5,3,2,15,2,1,4,37.91,Conservative
+CLT_205,48,328145,554790,Business Owner,10,4,2,10,4,1,8,53.49,Moderate
+CLT_206,39,403619,3130063,Self-Employed,5,2,1,0,3,4,5,29.35,Conservative
+CLT_207,62,568803,2234511,Self-Employed,3,4,5,10,3,4,1,60.05,Aggressive
+CLT_208,71,291688,3114011,Retired,3,2,2,5,1,1,2,22.8,Conservative
+CLT_209,39,482454,2008686,Salaried,5,4,3,10,2,1,7,53.94,Moderate
+CLT_210,63,312946,2476368,Salaried,7,1,2,15,4,3,2,16.48,Conservative
+CLT_211,39,339541,2482784,Self-Employed,15,1,5,10,5,2,3,46.31,Moderate
+CLT_212,60,571623,3235242,Salaried,7,2,2,5,4,4,6,35.46,Conservative
+CLT_213,63,121032,1042692,Self-Employed,10,3,2,3,2,3,3,35.9,Conservative
+CLT_214,48,177538,1619249,Salaried,20,4,2,10,1,3,2,56.49,Aggressive
+CLT_215,61,160299,1194683,Salaried,5,2,2,20,1,3,7,48.72,Moderate
+CLT_216,40,100359,949740,Salaried,5,1,1,5,2,2,7,16.79,Conservative
+CLT_217,31,249435,2949788,Salaried,20,2,4,10,3,2,8,63.99,Aggressive
+CLT_218,32,546991,3228537,Salaried,3,3,1,3,5,4,10,33.61,Conservative
+CLT_219,48,309685,2137793,Salaried,10,3,2,10,5,3,2,40.1,Conservative
+CLT_220,68,403844,658642,Business Owner,10,4,2,20,1,3,5,53.59,Moderate
+CLT_221,33,659389,6500454,Salaried,2,2,2,1,4,3,3,22.82,Conservative
+CLT_222,48,751801,5234351,Salaried,7,4,4,1,2,2,10,63.5,Aggressive
+CLT_223,59,348702,2016751,Salaried,3,4,3,5,1,5,6,58.85,Aggressive
+CLT_224,37,762587,1897130,Salaried,3,4,5,5,3,3,1,51.46,Moderate
+CLT_225,60,381043,4131036,Salaried,7,3,2,5,1,4,7,49.81,Moderate
+CLT_226,41,228531,1290646,Self-Employed,5,5,5,0,2,5,1,52.32,Moderate
+CLT_227,64,261209,2263926,Salaried,10,2,1,3,3,5,3,24.61,Conservative
+CLT_228,54,160444,492310,Business Owner,15,4,3,5,2,4,8,66.66,Aggressive
+CLT_229,52,222242,2577178,Retired,15,1,4,5,3,4,6,54.04,Moderate
+CLT_230,35,297476,1003576,Salaried,5,1,3,10,3,3,8,41.13,Moderate
+CLT_231,48,563527,2025987,Salaried,5,5,5,10,4,4,6,74.04,Aggressive
+CLT_232,66,933245,9817102,Salaried,5,3,2,5,1,2,9,48.19,Moderate
+CLT_233,28,169363,1876900,Self-Employed,3,4,1,10,1,4,6,43.09,Moderate
+CLT_234,62,449573,1675804,Salaried,20,4,4,5,3,1,1,52.44,Moderate
+CLT_235,50,204372,1314706,Business Owner,5,4,1,5,2,5,1,37.46,Conservative
+CLT_236,60,470279,4327364,Business Owner,3,2,4,5,4,2,8,47.21,Moderate
+CLT_237,57,337021,3613822,Business Owner,15,1,4,1,1,4,1,54.81,Aggressive
+CLT_238,47,132323,725137,Self-Employed,5,1,5,3,3,1,4,35.66,Conservative
+CLT_239,41,603537,4181729,Retired,1,5,3,5,5,1,1,34.97,Conservative
+CLT_240,56,259691,2412015,Salaried,3,2,5,15,1,5,4,63.13,Aggressive
+CLT_241,34,270047,2478201,Salaried,7,3,1,10,2,5,6,46.55,Moderate
+CLT_242,54,201115,1955055,Salaried,10,3,3,0,5,2,2,32.25,Conservative
+CLT_243,32,252746,1891628,Retired,3,1,1,5,3,1,5,10.59,Conservative
+CLT_244,57,458327,1190943,Self-Employed,15,3,4,1,1,5,10,72.61,Aggressive
+CLT_245,56,326411,3587818,Business Owner,15,1,4,10,2,5,1,45.8,Moderate
+CLT_246,31,433984,4595244,Salaried,15,1,5,15,4,1,1,40.37,Conservative
+CLT_247,62,441996,4366930,Retired,3,1,4,5,5,4,3,28.1,Conservative
+CLT_248,46,748902,1908618,Self-Employed,2,5,2,5,2,2,9,49.35,Moderate
+CLT_249,63,299978,1093771,Self-Employed,15,3,1,3,3,4,5,47.17,Moderate
+CLT_250,29,160769,1496406,Retired,5,5,5,3,4,3,7,69.51,Aggressive
+CLT_251,36,651460,1135475,Salaried,7,3,3,15,1,1,1,41.48,Moderate
+CLT_252,50,301848,3556330,Salaried,10,2,1,10,2,2,8,42.12,Moderate
+CLT_253,36,668656,3650874,Self-Employed,2,4,5,5,4,3,1,38.54,Conservative
+CLT_254,42,447243,4048793,Salaried,10,5,5,3,1,4,8,78.78,Aggressive
+CLT_255,57,337012,3646300,Salaried,20,3,3,0,4,1,2,41.99,Moderate
+CLT_256,34,438812,2476485,Salaried,10,1,4,1,3,5,9,58.29,Aggressive
+CLT_257,58,1059234,5138228,Salaried,5,2,1,1,5,4,3,16.35,Conservative
+CLT_258,32,1135222,8958924,Business Owner,15,5,1,3,1,5,2,59.26,Aggressive
+CLT_259,35,376306,2860071,Self-Employed,7,3,2,20,5,5,4,37.92,Conservative
+CLT_260,54,395578,2292758,Salaried,10,5,4,5,2,1,1,49.6,Moderate
+CLT_261,63,654699,5118852,Salaried,15,3,1,1,1,1,2,39.21,Conservative
+CLT_262,35,227495,2575585,Salaried,10,1,1,1,4,4,6,36.27,Conservative
+CLT_263,41,435038,2788690,Self-Employed,5,5,4,3,3,1,4,55.97,Aggressive
+CLT_264,69,357101,1273348,Retired,2,4,4,15,5,1,4,49.3,Moderate
+CLT_265,72,430477,2350689,Retired,3,4,4,3,1,3,9,53.02,Moderate
+CLT_266,54,229038,1291344,Salaried,7,5,4,10,1,5,2,57.05,Aggressive
+CLT_267,48,151106,434677,Salaried,7,1,5,15,3,4,4,54.9,Aggressive
+CLT_268,43,115827,371822,Self-Employed,7,5,4,1,5,3,2,47.88,Moderate
+CLT_269,55,195915,1702090,Self-Employed,5,2,3,5,3,1,5,30.8,Conservative
+CLT_270,54,281455,1425433,Self-Employed,10,5,5,20,4,2,4,72.08,Aggressive
+CLT_271,41,308274,3553299,Self-Employed,15,1,2,3,5,4,1,28.33,Conservative
+CLT_272,29,1051235,4265665,Self-Employed,3,3,1,0,5,1,1,17.72,Conservative
+CLT_273,34,665501,1689512,Salaried,10,4,4,20,3,3,9,75.68,Aggressive
+CLT_274,71,213384,2008327,Salaried,10,1,2,15,4,1,1,33.64,Conservative
+CLT_275,46,438554,4714840,Salaried,7,1,5,5,3,2,8,52.12,Moderate
+CLT_276,49,289556,1279892,Salaried,3,5,3,5,4,2,10,58.51,Aggressive
+CLT_277,49,309774,1121978,Salaried,10,1,5,1,3,4,5,55.24,Aggressive
+CLT_278,63,401085,1383961,Business Owner,20,4,1,15,3,5,4,52.11,Moderate
+CLT_279,30,509173,3554602,Salaried,10,5,4,5,3,1,8,81.91,Aggressive
+CLT_280,31,300561,1929113,Salaried,15,4,3,0,4,4,10,68.13,Aggressive
+CLT_281,40,650254,2746749,Self-Employed,20,3,3,10,4,4,2,53.82,Moderate
+CLT_282,49,193287,381609,Business Owner,5,3,2,20,5,5,10,58.13,Aggressive
+CLT_283,58,363482,2382864,Salaried,7,4,5,15,4,5,10,90.39,Aggressive
+CLT_284,50,1511662,17494448,Business Owner,7,3,2,3,1,1,2,38.46,Conservative
+CLT_285,47,409500,3419919,Retired,20,3,5,0,3,4,1,48.22,Moderate
+CLT_286,70,796727,5340316,Self-Employed,2,1,3,20,2,3,8,53.52,Moderate
+CLT_287,35,380916,1014100,Self-Employed,5,4,1,20,1,1,1,36.3,Conservative
+CLT_288,53,498534,2069205,Salaried,15,4,5,5,1,2,7,77.62,Aggressive
+CLT_289,52,351079,1613252,Retired,5,4,1,5,3,5,1,27.94,Conservative
+CLT_290,49,329811,3143243,Salaried,10,1,2,5,5,3,7,36.96,Conservative
+CLT_291,64,235928,2525718,Retired,5,4,5,3,3,2,3,50.49,Moderate
+CLT_292,40,458935,5033250,Self-Employed,20,4,5,1,3,2,1,58.92,Aggressive
+CLT_293,70,226761,2684390,Salaried,15,1,5,0,1,5,1,50.58,Moderate
+CLT_294,42,522338,6171345,Salaried,5,5,3,1,4,2,2,52.04,Moderate
+CLT_295,52,657965,7570868,Self-Employed,10,3,4,15,1,1,6,74.41,Aggressive
+CLT_296,51,443118,998846,Self-Employed,5,3,2,1,5,3,1,24.9,Conservative
+CLT_297,66,309453,911906,Salaried,7,4,4,1,5,5,9,62.49,Aggressive
+CLT_298,47,464948,2183813,Business Owner,10,3,3,5,5,1,7,44.47,Moderate
+CLT_299,40,305660,2232978,Business Owner,15,3,1,1,2,2,3,42.95,Moderate
+CLT_300,28,605948,1525939,Self-Employed,1,2,3,1,1,3,10,45.52,Moderate
+CLT_301,44,132286,1373243,Self-Employed,3,5,3,5,2,1,7,53.23,Moderate
+CLT_302,65,301165,2402073,Salaried,10,5,2,3,4,4,7,61.64,Aggressive
+CLT_303,28,121182,871883,Business Owner,7,1,2,5,2,2,2,22.89,Conservative
+CLT_304,68,159168,515030,Salaried,7,4,3,15,5,1,8,56.81,Aggressive
+CLT_305,52,766909,3189714,Business Owner,2,1,1,1,1,2,6,14.51,Conservative
+CLT_306,34,592645,1886552,Salaried,5,2,1,15,1,5,10,56.52,Aggressive
+CLT_307,41,243844,2547023,Self-Employed,15,5,4,15,2,5,5,92.2,Aggressive
+CLT_308,52,158517,1210181,Salaried,1,1,2,15,4,3,7,37.61,Conservative
+CLT_309,42,70934,653930,Salaried,5,2,4,5,4,3,4,48.64,Moderate
+CLT_310,32,268626,1237921,Business Owner,20,2,3,5,2,5,1,43.1,Moderate
+CLT_311,57,1371243,7402179,Self-Employed,2,4,3,5,4,1,2,36.51,Conservative
+CLT_312,58,460094,2645990,Self-Employed,10,3,3,10,4,4,9,56.2,Aggressive
+CLT_313,33,266261,2524196,Retired,5,3,3,0,3,4,8,48.11,Moderate
+CLT_314,40,467799,4495411,Retired,15,5,5,20,3,4,4,86.11,Aggressive
+CLT_315,38,153502,563589,Business Owner,10,3,5,5,1,2,7,67.59,Aggressive
+CLT_316,57,307574,3502086,Salaried,15,4,2,10,2,4,1,46.35,Moderate
+CLT_317,60,382587,1058572,Self-Employed,3,1,4,3,3,4,1,24.17,Conservative
+CLT_318,60,345464,3768764,Business Owner,7,2,5,0,1,5,6,52.09,Moderate
+CLT_319,70,559580,1429253,Salaried,10,5,1,5,3,1,7,51.79,Moderate
+CLT_320,62,437816,1872831,Salaried,3,5,4,5,1,4,10,84.4,Aggressive
+CLT_321,42,523126,5434245,Business Owner,3,4,3,3,4,5,8,60.81,Aggressive
+CLT_322,32,248052,839573,Self-Employed,1,2,5,3,1,2,3,34.27,Conservative
+CLT_323,55,593503,3467519,Self-Employed,20,1,3,1,1,4,9,63.02,Aggressive
+CLT_324,69,887279,5522000,Retired,10,5,5,5,4,1,5,70.02,Aggressive
+CLT_325,71,212440,865739,Self-Employed,7,4,1,3,2,4,9,43.52,Moderate
+CLT_326,38,222296,1991233,Salaried,10,2,1,20,2,4,2,36.73,Conservative
+CLT_327,38,755157,7883094,Salaried,7,3,5,1,2,1,1,51.14,Moderate
+CLT_328,29,326035,3483044,Salaried,7,4,3,3,2,1,1,43.75,Moderate
+CLT_329,34,783950,3969046,Salaried,5,3,3,3,4,4,10,46.7,Moderate
+CLT_330,52,283964,2008741,Business Owner,7,5,1,5,4,2,1,37.14,Conservative
+CLT_331,52,806351,3312705,Business Owner,3,1,2,5,2,3,10,28.65,Conservative
+CLT_332,44,389382,1584926,Salaried,15,2,5,5,4,1,8,60.22,Aggressive
+CLT_333,41,417494,1333128,Salaried,15,1,2,20,4,5,2,47.19,Moderate
+CLT_334,65,856487,9738428,Business Owner,5,4,3,3,3,3,9,56.59,Aggressive
+CLT_335,48,296863,3213210,Salaried,7,4,2,10,3,5,2,44.67,Moderate
+CLT_336,64,215859,2085687,Self-Employed,3,5,2,0,5,1,2,34.95,Conservative
+CLT_337,71,283024,1962897,Self-Employed,20,3,1,3,3,2,6,47.62,Moderate
+CLT_338,42,464531,3089773,Self-Employed,15,1,5,5,2,4,3,62.13,Aggressive
+CLT_339,37,153097,1081221,Salaried,20,3,5,0,3,4,3,64.62,Aggressive
+CLT_340,70,514324,3669168,Self-Employed,5,1,1,5,5,4,2,20.99,Conservative
+CLT_341,56,269325,1632893,Salaried,3,4,2,10,4,5,7,54.83,Aggressive
+CLT_342,41,680985,1963569,Self-Employed,3,4,3,10,1,5,1,51.99,Moderate
+CLT_343,55,97067,273677,Salaried,2,5,2,5,3,1,3,39.28,Conservative
+CLT_344,51,235011,2702302,Self-Employed,2,2,4,5,4,2,6,39.4,Conservative
+CLT_345,68,143263,939994,Self-Employed,2,2,2,3,2,5,5,29.44,Conservative
+CLT_346,39,229940,2646300,Salaried,20,1,1,0,5,3,7,25.72,Conservative
+CLT_347,72,415075,1335527,Salaried,2,3,2,0,5,5,3,27.09,Conservative
+CLT_348,70,328215,2402984,Salaried,3,3,3,10,5,3,7,47.37,Moderate
+CLT_349,36,315099,1159889,Salaried,15,4,1,20,1,1,8,69.2,Aggressive
+CLT_350,35,331853,1379990,Salaried,7,4,5,0,3,3,4,57.29,Aggressive
+CLT_351,51,405089,735468,Retired,10,1,1,5,3,5,3,33.35,Conservative
+CLT_352,30,208002,571799,Salaried,7,2,1,10,4,4,6,41.31,Moderate
+CLT_353,41,534329,5945429,Business Owner,15,3,3,15,5,1,6,54.84,Aggressive
+CLT_354,47,521500,2542884,Retired,7,2,3,5,2,2,1,37.06,Conservative
+CLT_355,71,447651,3529887,Salaried,7,1,2,5,3,5,6,35.62,Conservative
+CLT_356,72,491930,3139816,Self-Employed,10,5,2,10,4,5,2,59.78,Aggressive
+CLT_357,34,426355,2432243,Business Owner,5,4,1,15,4,4,6,50.43,Moderate
+CLT_358,68,1109356,7859569,Self-Employed,5,3,4,1,4,1,10,46.21,Moderate
+CLT_359,32,345275,1196726,Salaried,7,2,2,20,2,4,6,49.56,Moderate
+CLT_360,61,305927,3634517,Salaried,3,5,1,0,5,5,8,52.24,Moderate
+CLT_361,66,239320,2415273,Salaried,10,1,2,15,1,4,4,43.84,Moderate
+CLT_362,68,205305,1906658,Self-Employed,5,3,5,0,3,3,10,64.74,Aggressive
+CLT_363,38,182688,1173217,Retired,3,5,2,1,4,3,9,53.4,Moderate
+CLT_364,68,222161,689856,Retired,3,5,5,0,1,2,10,67.57,Aggressive
+CLT_365,33,348406,3890646,Salaried,15,2,2,3,3,2,8,49.8,Moderate
+CLT_366,51,435331,2213468,Business Owner,5,4,1,3,3,4,7,36.28,Conservative
+CLT_367,49,372550,754831,Salaried,10,1,2,1,4,1,6,25.04,Conservative
+CLT_368,42,237745,1211367,Retired,15,1,2,5,1,1,10,55.21,Aggressive
+CLT_369,28,594277,5848754,Salaried,2,2,1,3,2,2,9,34.53,Conservative
+CLT_370,62,543985,4372791,Retired,10,5,3,10,2,4,5,65.39,Aggressive
+CLT_371,43,331768,3113246,Business Owner,5,4,2,15,4,4,1,44.98,Moderate
+CLT_372,57,252937,2487172,Salaried,3,3,4,10,2,3,1,45.37,Moderate
+CLT_373,46,489742,1824545,Salaried,10,2,3,1,3,3,3,38.23,Conservative
+CLT_374,44,401669,4498582,Business Owner,15,1,3,3,4,1,1,33.28,Conservative
+CLT_375,67,163330,996131,Salaried,5,2,3,15,4,2,3,35.11,Conservative
+CLT_376,32,348924,2864541,Self-Employed,7,1,1,0,1,1,2,17.2,Conservative
+CLT_377,61,418369,637695,Retired,5,1,4,3,5,4,10,45.19,Moderate
+CLT_378,61,220834,2634631,Self-Employed,7,4,1,20,1,4,1,37.32,Conservative
+CLT_379,45,402083,1789032,Salaried,7,1,4,20,1,2,7,50.65,Moderate
+CLT_380,39,162729,350137,Salaried,7,1,5,3,1,2,4,54.59,Aggressive
+CLT_381,28,755324,4767417,Salaried,7,3,4,10,2,2,2,51.84,Moderate
+CLT_382,70,719543,2054162,Retired,3,2,3,5,5,5,8,36.72,Conservative
+CLT_383,70,315248,977089,Salaried,10,3,2,10,2,3,10,51.96,Moderate
+CLT_384,38,442369,3600427,Salaried,10,1,5,0,4,4,8,52.69,Moderate
+CLT_385,29,96234,541387,Salaried,10,2,2,1,3,3,10,54.47,Moderate
+CLT_386,33,191761,2143782,Retired,2,3,3,5,1,4,6,48.65,Moderate
+CLT_387,31,308174,1494996,Salaried,5,4,4,1,3,3,7,63.2,Aggressive
+CLT_388,65,200852,1832752,Business Owner,5,3,5,10,1,2,2,57.18,Aggressive
+CLT_389,68,536551,3402561,Business Owner,2,3,5,3,3,5,9,65.36,Aggressive
+CLT_390,34,1086544,9159010,Business Owner,3,3,1,15,3,4,8,39.57,Conservative
+CLT_391,61,189636,1478554,Retired,5,2,5,15,3,4,3,59.94,Aggressive
+CLT_392,36,228523,1477225,Business Owner,10,2,1,5,2,5,4,35.66,Conservative
+CLT_393,44,412295,4731349,Retired,3,3,3,10,4,2,7,50.73,Moderate
+CLT_394,54,878625,4479663,Salaried,15,1,5,3,3,1,1,38.93,Conservative
+CLT_395,60,184922,621517,Business Owner,7,4,4,5,2,3,9,68.22,Aggressive
+CLT_396,67,415388,3580639,Self-Employed,10,4,5,1,3,2,3,59.18,Aggressive
+CLT_397,30,986298,10240810,Self-Employed,7,2,2,15,1,3,1,38.23,Conservative
+CLT_398,36,146024,280755,Business Owner,7,2,2,15,5,2,4,37.27,Conservative
+CLT_399,40,179048,1113883,Retired,7,2,2,15,4,2,9,45.92,Moderate
+CLT_400,41,286936,3119315,Business Owner,20,4,2,15,2,2,3,54.0,Moderate

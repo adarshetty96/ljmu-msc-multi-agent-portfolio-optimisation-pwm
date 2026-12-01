@@ -1,0 +1,21 @@
+Ticker,Annualised Return,Annualised Vol,Sharpe Ratio,Max Drawdown,Asset Class
+AAPL,14.90%,27.09%,0.41,-30.02%,Equity
+MSFT,12.38%,27.58%,0.32,-34.45%,Equity
+NVDA,65.22%,55.27%,1.11,-61.64%,Equity
+GOOGL,14.41%,32.74%,0.33,-43.63%,Equity
+JPM,19.12%,24.99%,0.62,-37.93%,Equity
+BAC,4.76%,27.57%,0.04,-46.64%,Equity
+GS,18.64%,26.53%,0.56,-30.51%,Equity
+JNJ,-1.47%,16.38%,-0.31,-18.41%,Equity
+UNH,4.67%,24.41%,0.04,-22.05%,Equity
+PFE,-17.89%,24.41%,-0.88,-51.18%,Equity
+XOM,24.91%,27.23%,0.78,-20.51%,Equity
+CVX,13.73%,25.77%,0.39,-24.95%,Equity
+WMT,24.63%,20.63%,1.02,-25.74%,Equity
+PG,5.00%,17.59%,0.08,-23.77%,Equity
+KO,5.88%,15.62%,0.14,-17.27%,Equity
+SPY,9.86%,17.51%,0.35,-24.47%,Equity ETF
+AGG,-1.92%,7.08%,-0.79,-16.03%,Bond ETF
+TLT,-11.97%,17.80%,-0.88,-39.83%,Bond ETF
+SHY,1.39%,2.34%,-0.97,-4.92%,Bond ETF
+GLD,13.24%,14.56%,0.66,-21.03%,Commodity ETF

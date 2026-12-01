@@ -1,0 +1,21 @@
+Ticker,Instrument,Sector,Asset_Class
+AAPL,Apple Inc.,Technology,Equity
+MSFT,Microsoft Corporation,Technology,Equity
+NVDA,NVIDIA Corporation,Technology,Equity
+GOOGL,Alphabet Inc.,Technology,Equity
+JPM,JPMorgan Chase & Co.,Financials,Equity
+BAC,Bank of America Corp.,Financials,Equity
+GS,Goldman Sachs Group,Financials,Equity
+JNJ,Johnson & Johnson,Healthcare,Equity
+UNH,UnitedHealth Group,Healthcare,Equity
+PFE,Pfizer Inc.,Healthcare,Equity
+XOM,ExxonMobil Corporation,Energy,Equity
+CVX,Chevron Corporation,Energy,Equity
+WMT,Walmart Inc.,Consumer Staples,Equity
+PG,Procter & Gamble Co.,Consumer Staples,Equity
+KO,The Coca-Cola Company,Consumer Staples,Equity
+SPY,SPDR S&P 500 ETF Trust,Broad Market,Equity ETF
+AGG,iShares Core US Aggregate Bond,Fixed Income,Bond ETF
+TLT,iShares 20+ Year Treasury Bond,Fixed Income,Bond ETF
+SHY,iShares 1-3 Year Treasury Bond,Fixed Income,Bond ETF
+GLD,SPDR Gold Shares,Commodities,Commodity ETF

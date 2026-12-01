@@ -1,0 +1,6 @@
+Strategy,Mean Turnover per Decision (Including Initial Deployment),Terminal Gross–Net Value Difference ($),Annualised Return Drag
+Multi-Agent: Conservative,27.04%,"$4,044",-0.12%
+Multi-Agent: Moderate,35.66%,"$5,882",-0.16%
+Multi-Agent: Aggressive,40.84%,"$7,400",-0.19%
+Markowitz MVO (no tier-specific constraints),41.20%,"$7,547",-0.19%
+Equal-Weight (1/N),15.90%,"$2,616",-0.07%

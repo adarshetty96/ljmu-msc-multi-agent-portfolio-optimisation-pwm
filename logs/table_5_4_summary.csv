@@ -1,0 +1,5 @@
+Risk Tier,Events,D1: Factual Accuracy,D2: Quant Grounding,"D3: Tier, Horizon and Constraint Alignment",D4: Completeness,Mean Rubric Score
+Conservative,12,100.0%,100.0%,100.0%,100.0%,4.00 / 4.00
+Moderate,12,100.0%,100.0%,100.0%,100.0%,4.00 / 4.00
+Aggressive,12,100.0%,100.0%,100.0%,100.0%,4.00 / 4.00
+All Tiers Combined,36,100.0%,100.0%,100.0%,100.0%,4.00 / 4.00
